@@ -1,0 +1,89 @@
+name: "Feature Request"
+description: "Propose a new feature or improvement for TextUtils."
+title: "[FEATURE] "
+labels:
+  - "type: feature"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Feature Request
+
+        Describe the proposed functionality and the problem it solves.
+        Focus on user requirements and measurable outcomes.
+
+  - type: textarea
+    id: problem_statement
+    attributes:
+      label: Problem Statement
+      description: What problem or limitation are you trying to solve?
+      placeholder: "Describe the current limitation."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: Explain the functionality you want to introduce.
+      placeholder: "Describe your proposed implementation or behavior."
+    validations:
+      required: true
+
+  - type: textarea
+    id: user_value
+    attributes:
+      label: Expected User Value
+      description: How will this feature improve the user experience?
+      placeholder: "Explain the expected benefits."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feature_area
+    attributes:
+      label: Feature Area
+      description: Which application area will this feature affect?
+      options:
+        - Frontend
+        - Backend
+        - Core Text Processing
+        - Paraphrasing
+        - Testing
+        - Infrastructure
+        - Security
+        - Multiple Areas
+        - New Application Area
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Define the conditions that must be satisfied for this feature to be accepted.
+      placeholder: |
+        - [ ] The feature works as expected.
+        - [ ] Input validation is implemented.
+        - [ ] Relevant tests are added.
+        - [ ] Documentation is updated.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Describe alternative approaches, if any.
+      placeholder: "List other possible solutions."
+    validations:
+      required: false
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References and Additional Context
+      description: Include mockups, screenshots, technical references, or related issues.
+      placeholder: "Add relevant references."
+    validations:
+      required: false

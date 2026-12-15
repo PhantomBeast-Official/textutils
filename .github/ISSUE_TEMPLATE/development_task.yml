@@ -1,0 +1,102 @@
+name: "Development Task"
+description: "Create a structured engineering, maintenance, or technical task."
+title: "[TASK] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Development Task
+
+        Use this form for technical implementation, maintenance,
+        refactoring, infrastructure, and engineering activities.
+
+  - type: input
+    id: task_summary
+    attributes:
+      label: Task Summary
+      description: Provide a concise description of the task.
+      placeholder: "Example: Configure automated CI testing."
+    validations:
+      required: true
+
+  - type: textarea
+    id: task_objective
+    attributes:
+      label: Objective
+      description: What needs to be accomplished?
+      placeholder: "Explain the main objective."
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: Background and Context
+      description: Explain why this task is necessary.
+      placeholder: "Provide technical or project context."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: task_category
+    attributes:
+      label: Task Category
+      description: Select the most relevant technical area.
+      options:
+        - Frontend
+        - Backend
+        - Core Text Processing
+        - Paraphrasing
+        - Testing and Quality Assurance
+        - Infrastructure and DevOps
+        - Security
+        - Documentation
+        - Refactoring
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope of Work
+      description: Define what is included and excluded.
+      placeholder: |
+        Included:
+        -
+
+        Excluded:
+        -
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      description: Define the measurable completion conditions.
+      placeholder: |
+        - [ ] Implementation is complete.
+        - [ ] Relevant tests pass.
+        - [ ] Code follows project conventions.
+        - [ ] Documentation is updated where necessary.
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and Blockers
+      description: Identify related issues, technical dependencies, or external requirements.
+      placeholder: "List dependencies or write None."
+    validations:
+      required: false
+
+  - type: textarea
+    id: technical_notes
+    attributes:
+      label: Technical Notes
+      description: Include implementation suggestions, constraints, or references.
+      placeholder: "Provide relevant technical details."
+    validations:
+      required: false
