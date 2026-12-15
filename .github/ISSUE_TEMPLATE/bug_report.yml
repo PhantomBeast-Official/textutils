@@ -1,0 +1,109 @@
+name: "Bug Report"
+description: "Report an unexpected behavior, error, or defect in TextUtils."
+title: "[BUG] "
+labels:
+  - "type: bug"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Bug Report
+
+        Thank you for reporting a problem.
+        Provide accurate details so the development team can investigate it.
+
+  - type: textarea
+    id: bug_summary
+    attributes:
+      label: Bug Summary
+      description: Describe the problem clearly.
+      placeholder: "Example: Word counter includes leading spaces in the total."
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: Actual Behavior
+      description: What happens when you use the affected functionality?
+      placeholder: "Describe the unexpected result."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected Behavior
+      description: What should happen instead?
+      placeholder: "Describe the correct expected result."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: Steps to Reproduce
+      description: Provide clear steps to reproduce the problem.
+      placeholder: |
+        1. Open TextUtils.
+        2. Navigate to the affected tool.
+        3. Enter the sample text.
+        4. Observe the incorrect result.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: affected_area
+    attributes:
+      label: Affected Area
+      description: Which part of TextUtils is affected?
+      options:
+        - Frontend
+        - Backend
+        - Core Text Processing
+        - Paraphrasing
+        - Testing
+        - Infrastructure
+        - Security
+        - Documentation
+        - Multiple Areas
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impact
+      description: How significantly does this issue affect functionality?
+      options:
+        - Blocks essential functionality
+        - Major functionality is affected
+        - Normal functionality is affected
+        - Minor inconvenience
+        - Cosmetic issue
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment Information
+      description: Provide relevant device, operating system, browser, and application version details.
+      placeholder: |
+        Device:
+        Operating System:
+        Browser:
+        Application Version:
+        Branch:
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context
+      description: Include screenshots, error messages, logs, or other relevant information.
+      placeholder: "Add any additional information here."
+    validations:
+      required: false

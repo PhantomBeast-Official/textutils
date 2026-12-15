@@ -1,0 +1,71 @@
+name: "Documentation Request"
+description: "Report missing, incorrect, or outdated project documentation."
+title: "[DOCS] "
+labels:
+  - "type: documentation"
+  - "area: documentation"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Documentation Request
+
+        Use this form to report documentation problems
+        or request new technical and user documentation.
+
+  - type: dropdown
+    id: documentation_type
+    attributes:
+      label: Documentation Type
+      description: What type of documentation needs attention?
+      options:
+        - README
+        - Installation Guide
+        - Developer Guide
+        - API Documentation
+        - Architecture Documentation
+        - User Guide
+        - Contribution Guidelines
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_documentation
+    attributes:
+      label: Current Documentation
+      description: Explain what currently exists or what is missing.
+      placeholder: "Describe the current documentation problem."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_changes
+    attributes:
+      label: Proposed Documentation Changes
+      description: Explain what should be added, corrected, or removed.
+      placeholder: "Describe the required changes."
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Include relevant source files, URLs, or related issues.
+      placeholder: "Add useful references."
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Acceptance Criteria
+      description: How will we know the documentation task is complete?
+      placeholder: |
+        - [ ] Required information is documented.
+        - [ ] Instructions are accurate.
+        - [ ] Formatting is consistent.
+        - [ ] Relevant links are verified.
+    validations:
+      required: true
